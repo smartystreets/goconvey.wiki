@@ -1,8 +1,13 @@
-## GoConvey - BDD in Go - by SmartyStreets
+GoConvey FAQ
+============
 
-Welcome to GoConvey, a yummy BDD tool for gophers.
+#### Can I use GoConvey with `go test`?
 
-#### What is this?
+Yes! That's the point.
+
+[TODO: Update the Q/A's below]
+
+#### What is GoConvey?
 
 At the most fundamental level, GoConvey is an extension of the GoLang testing tools.
 
