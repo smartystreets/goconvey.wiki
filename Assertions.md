@@ -1,4 +1,4 @@
-GoConvey comes with a lot of standard, built-in assertions you can use with `So()`.
+GoConvey comes with a lot of standard assertions you can use with `So()`.
 
 ### General Equality
 

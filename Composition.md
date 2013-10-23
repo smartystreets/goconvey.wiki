@@ -55,6 +55,12 @@ Convey("Comparing two variables", func() {
 })
 ```
 
+If you haven't yet implemented a test or scope, just set its function to `nil` to [[skip|Skip]] it:
+
+```go
+Convey("This isn't yet implemented", nil)
+```
+
 ### [[Next|Assertions]]
 
-Next, you should learn about the [[standard assertions|Assertions]]. You may also *Skip* ahead to [[Skip|Skip]] to make testing more convenient.
+Next, you should learn about the [[standard assertions|Assertions]]. You may also skip ahead to [[executing tests|Execution]] or to [[Skip|Skip]] to make testing more convenient.
