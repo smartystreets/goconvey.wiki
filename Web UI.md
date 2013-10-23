@@ -45,6 +45,26 @@ http://localhost:8080
 
 Click the "Code Gen" link in the top-right corner to open the code generator. Type your test descriptors in the textbox, and use Tab to indent. Test stubs will automatically be created for you which you can then copy+paste into your Go test file.
 
+The idea is to describe your program's behavior in a natural, flowing way.
+
+For example (make sure to convert spaces to tabs, as GitHub transformed them to spaces):
+
+	Test Integer Stuff
+		Subject: Integer incrementation and decrementation
+			Given a starting integer value
+				When incremented
+					The value should be greater by one
+					The value should NOT be what it used to be
+				When decremented
+					The value should be lesser by one
+					The value should NOT be what it used to be
+
+There are a few to notice:
+
+ - Lines starting with "Test" (case-sensitive), without indentation, are treated as the name of the test function
+ - Tab indentation defines scope
+ - Assertions are not made here; you'll do that later after pasting the generated code into your `_test.go` file.
+
 
 
 ### Graphical feature tour
