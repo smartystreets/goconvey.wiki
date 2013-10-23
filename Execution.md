@@ -66,7 +66,7 @@ go test -v
 
 ### Auto-test and web UI
 
-If you're tired of hitting <kbd>Up</kdb>, <kbd>Enter</kbd> all the time, try [[running tests automatically|Auto-test]].
+If you're tired of hitting <kbd>Up</kbd>, <kbd>Enter</kbd> all the time, try [[running tests automatically|Auto-test]].
 
 If you're tired of the terminal altogether, check out the [[web UI|Web-UI]] which displays test output elegantly in the browser.
 

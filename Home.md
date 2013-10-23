@@ -1,6 +1,6 @@
 Welcome to GoConvey, a yummy testing tool for gophers.
 
-**[[SPRINGBOARD TO DOCUMENTATION.|Documentation]]**
+**[[Springboard to documentation & tutorial|Documentation]]**
 
 
 ### Main Features
