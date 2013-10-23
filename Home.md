@@ -1,4 +1,4 @@
-Welcome to GoConvey, a yummy testing tool for gophers.
+Welcome to GoConvey, a yummy testing tool for gophers. [[Springboard to documentation.|Documentation]]
 
 
 ### Main Features
@@ -64,4 +64,10 @@ Save the file, then glance over at your browser window, and you'll see that the 
 
 Change the assertion (the line with `So()`) to make the test fail, then see the output change in your browser.
 
-You can also run tests from the terminal as usual, with `go test`. If you want the tests to run automatically in the terminal, check out the idle.py script.
+You can also run tests from the terminal as usual, with `go test`. If you want the tests to run automatically in the terminal, check out [[the auto-test script|Auto-test]].
+
+
+### Full Documentation
+
+See the [[documentation index|Documentation]] for details about assertions, writing tests, execution, etc.
+
