@@ -1,0 +1,18 @@
+There are two ways to run tests automatically with GoConvey: in the terminal or in the browser.
+
+
+### 1. In the terminal: idle.py
+
+For viewing test reports in the terminal, use idle.py, bundled with GoConvey:
+
+```sh
+$GOPATH/src/github.com/smartystreets/goconvey/scripts/idle.py -v
+```
+
+Run this from your project's top-level folder, and any changes to `.go` files under your current directory will trigger tests to run. The `-v` option enables "verbose" mode, and is entirely optional.
+
+
+
+### 2. In the browser: goconvey-server
+
+When you use the [[web UI|Web-UI]] to watch test results, tests are already run automatically.

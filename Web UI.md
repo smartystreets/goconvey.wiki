@@ -1,19 +1,5 @@
 The web UI is a powerful, elegant tool for viewing Go test results in your browser.
 
-### Features
-
-- Customize the watched directory
-- Automatically updates when `.go` files are changed
-- Test code generator
-- Nested display of GoConvey tests for easy reading
-- Supports traditional Go tests
-- Responsive layout so you can squish the browser next to the code if you have to
-- Panics, failed builds, and failed tests are highlighted
-- Silky-smooth appearance and transitions
-- Direct link to the problem lines into Sublime Text editor
-
-[Scroll to the bottom for a graphical feature tour.](#graphical-feature-tour)
-
 
 ### Quick start
 
@@ -35,6 +21,23 @@ Then open your browser to:
 ```sh
 http://localhost:8080
 ```
+
+
+
+### Features
+
+- Customize the watched directory
+- Automatically updates when `.go` files are changed
+- Test code generator
+- Nested display of GoConvey tests for easy reading
+- Supports traditional Go tests
+- Responsive layout so you can squish the browser next to the code if you have to
+- Panics, failed builds, and failed tests are highlighted
+- Silky-smooth appearance and transitions
+- Direct link to the problem lines into Sublime Text editor
+
+[Scroll to the bottom for a graphical feature tour.](#graphical-feature-tour)
+
 
 
 
