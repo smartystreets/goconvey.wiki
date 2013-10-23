@@ -1,6 +1,3 @@
-# Comprehensive list of features
-
-
 > **✓** = Has it
 >
 > **~** = Kind of has it

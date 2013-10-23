@@ -1,6 +1,3 @@
-GoConvey
-=========
-
 Welcome to GoConvey, a yummy testing tool for gophers.
 
 
@@ -12,10 +9,11 @@ Welcome to GoConvey, a yummy testing tool for gophers.
 - Huge suite of regression tests
 - Test code generator
 
-View a **[comprehensive table of all features](Features Table)** compared to other Go testing repositories.
+View a **[comprehensive table of all features](Features-Table)** compared to other Go testing tools.
 
 
-### Start in 25 seconds
+
+### Get going in 25 seconds
 
 1. In your terminal:
 ```sh
@@ -30,6 +28,9 @@ $GOPATH/bin/goconvey-server
 http://localhost:8080
 ```
 If you have existing Go tests, they will run automatically and the results will appear in your browser.
+
+
+
 
 ### Your first GoConvey test
 
