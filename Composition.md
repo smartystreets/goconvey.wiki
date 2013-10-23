@@ -5,7 +5,7 @@ First, take a look through the [examples folder](https://github.com/smartystreet
 
 ### Functions
 
-See [GoDoc](http://godoc.org/github.com/smartystreets/goconvey) for exported functions. You'd be most interested in the [convey](http://godoc.org/github.com/smartystreets/goconvey/convey) package.
+See [GoDoc](http://godoc.org/github.com/smartystreets/goconvey) for exported functions and assertions. You'd be most interested in the [convey](http://godoc.org/github.com/smartystreets/goconvey/convey) package.
 
 
-### TODO: Examples/fancier stuff?
+### TODO: Examples/fancy stuff?
