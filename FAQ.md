@@ -1,6 +1,6 @@
 #### What is GoConvey?
 
-Basically, GoConvey is an extension of the built-in Go test tool. It facilitates [Behavior-driven Development (BDD)](https://en.wikipedia.org/wiki/Behavior-driven_development) in Go, though this is not the only way to use it. Many people continue to write traditional Go tests but prefer [GoConvey's web UI](Web-UI) for reporting test results.
+Basically, GoConvey is an extension of the built-in Go test tool. It facilitates [Behavior-driven Development (BDD)](https://en.wikipedia.org/wiki/Behavior-driven_development) in Go, though this is not the only way to use it. Many people continue to write traditional Go tests but prefer [[GoConvey's web UI|Web-UI]] for reporting test results.
 
 
 #### Can I use GoConvey with `go test`?
@@ -9,17 +9,17 @@ Yes, that's the point!
 
 
 
-#### What is [the web UI](Web-UI)?
+#### What is [[the web UI|Web-UI]]?
 
-It's test results in your browser. It updates automatically as files in the watched directories are saved or changed. See the [web UI](Web-UI) wiki page for more information.
+It's test results in your browser. It updates automatically as files in the watched directories are saved or changed. See the [[web UI|Web-UI]] wiki page for more information.
 
 
 
 #### How can I get tests to run automatically?
 
-If you're using the [web UI](Web-UI) with `goconvey-server` to watch tests in your browser, then tests already run automatically when `.go` files are changed.
+If you're using the [[web UI|Web-UI]] with `goconvey-server` to watch tests in your browser, then tests already run automatically when `.go` files are changed.
 
-For running tests in your terminal, check out how to use [the idle.py auto-test script](Auto-test). (It's really easy!)
+For running tests in your terminal, check out how to use [[the idle.py auto-test script|Auto-test]]. (It's really easy!)
 
 
 

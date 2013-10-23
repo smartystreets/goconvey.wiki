@@ -9,7 +9,7 @@ Welcome to GoConvey, a yummy testing tool for gophers.
 - Huge suite of regression tests
 - Test code generator
 
-View a **[comprehensive table of all features](Features-Table)** compared to other Go testing tools.
+View a **[[comprehensive table of all features|wiki/Features-Table]]** compared to other Go testing tools.
 
 
 
