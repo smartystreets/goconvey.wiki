@@ -21,4 +21,4 @@ When you use the [[web UI|Web-UI]] to watch test results, tests are already run 
 
 ### Performance
 
-Either way you choose to auto-test, tests are run across multiple goroutines to bring results back as fast as possible.
+One of the advantages with method #2 (in the browser) is that tests are run across multiple goroutines to bring results back as fast as possible.
