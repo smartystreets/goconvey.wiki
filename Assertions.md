@@ -67,7 +67,7 @@ GoConvey comes with a lot of standard assertions you can use with `So()`.
 	So(time.New(), ShouldNotHappenWithin, duration, time.Now())
 
 Thanks to [github.com/jacobsa](https://github.com/jacobsa) for his excellent 
-[oglematchers](https://github.com/jacobsa/oglmatchers) library, which
+[oglematchers](https://github.com/jacobsa/oglematchers) library, which
 is what many of these methods make use of to do their jobs.
 
 
