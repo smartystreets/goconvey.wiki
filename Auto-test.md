@@ -13,7 +13,7 @@ Run this from your project's top-level folder, and any changes to `.go` files un
 
 
 
-### 2. In the browser: goconvey-server
+### 2. In the browser: `goconvey` server
 
 When you use the [[web UI|Web-UI]] to watch test results, tests are already run automatically.
 

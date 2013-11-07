@@ -17,7 +17,7 @@ It's test results in your browser. It updates automatically as files in the watc
 
 #### How can I get tests to run automatically?
 
-If you're using the [[web UI|Web-UI]] with `goconvey-server` to watch tests in your browser, then tests already run automatically when `.go` files are changed.
+If you're using the [[web UI|Web-UI]] with `goconvey` (the server) to watch tests in your browser, then tests already run automatically when `.go` files are changed.
 
 For running tests in your terminal, check out how to use [[the idle.py auto-test script|Auto-test]]. (It's really easy!)
 

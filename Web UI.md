@@ -8,12 +8,12 @@ The web UI is a powerful, elegant tool for viewing Go test results in your brows
 **In your terminal:**
 
 - `cd` to your project's path
-- `go install github.com/smartystreets/goconvey/web/goconvey-server`
+- `go install github.com/smartystreets/goconvey`
 
-From now on, you need only run the `goconvey-server`:
+From now on, you need only run the `goconvey` server:
 
 ```sh
-$GOPATH/bin/goconvey-server
+$GOPATH/bin/goconvey
 ```
 
 Then open your browser to:
@@ -71,3 +71,17 @@ There are a few to notice:
 ### Graphical feature tour
 
 ![GoConvey web UI](http://i.imgur.com/O7uVvoq.png)
+
+
+### Server command line flags
+
+```sh
+$GOPATH/bin/goconvey -help
+
+Usage of /Users/mike/work/dev/goconvey/bin/goconvey:
+  -host="127.0.0.1": The host at which to serve http.
+  -packages=10: The number of packages to test in parallel. Higher == faster but more costly in terms of computing. (default: 10)
+  -poll=250ms: The interval to wait between polling the file system for changes (default: 250ms).
+  -port=8080: The port at which to serve http.
+
+```
