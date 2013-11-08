@@ -37,8 +37,8 @@ GoConvey comes with a lot of standard assertions you can use with `So()`.
 	So("asdf", ShouldNotStartWith, "df")
 	So("asdf", ShouldEndWith, "df")
 	So("asdf", ShouldNotEndWith, "df")
-	So("asdf", ShouldContain, "sd")		// optional 'expected occurences' arguments?
-	So("asdf", ShouldNotContain, "er")
+	So("asdf", ShouldContainSubstring, "sd")		// optional 'expected occurences' arguments?
+	So("asdf", ShouldNotContainSubstring, "er")
 	So("adsf", ShouldBeBlank)
 	So("asdf", ShouldNotBeBlank)
 
