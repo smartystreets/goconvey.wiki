@@ -29,6 +29,7 @@ http://localhost:8080
 - Customize the watched directory
 - Automatically updates when `.go` files are changed
 - Test code generator
+- Browser notifications (with toggle on/off)
 - Colored diff on most failing tests' outputs
 - Nested display of GoConvey tests for easy reading
 - Supports traditional Go tests
