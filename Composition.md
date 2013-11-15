@@ -34,15 +34,15 @@ func TestSomething(t *testing.T) {
 To set up test cases, we use `Convey()` to define scope/context/behavior/ideas, and `So()` to make assertions. For example:
 
 ```go
-Convey("1 should equal 1", func() {
+Convey("1 should equal 1", t, func() {
 	So(1, ShouldEqual, 1)
 })
 ```
 
-There's a working GoConvey test. Here's some more:
+There's a working GoConvey test. Notice that we pass in the `*testing.T` object. Only the top-level calls to `Convey()` require that. For nested calls, you can omit it. For instance:
 
 ```go
-Convey("Comparing two variables", func() {
+Convey("Comparing two variables", t, func() {
 	myVar := "Hello, world!"
 
 	Convey(`"Asdf" should NOT equal "qwerty"`, func() {
