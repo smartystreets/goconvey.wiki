@@ -1,7 +1,7 @@
 Sometimes a test suite might need an assertion that is too specific to be included in the general repository. Not to worry, simply implement a function with the following signature (replace the bracketed parts and string values):
 
 ```go
-func should<do-something>(actual interface, expected ...interface{}) string {
+func should<do-something>(actual interface{}, expected ...interface{}) string {
     if <some-important-condition-is-met(actual, expected)> {
         return ""   // empty string means the assertion passed
     } else {
@@ -13,7 +13,7 @@ func should<do-something>(actual interface, expected ...interface{}) string {
 Suppose I implemented the following assertion:
 
 ```go
-func shouldScareGophersMoreThan(actual interface, expected ...interface{}) string {
+func shouldScareGophersMoreThan(actual interface{}, expected ...interface{}) string {
     if actual == "BOO!" && expected[0] == "boo" {
         return ""
     } else {
