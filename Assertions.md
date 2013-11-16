@@ -12,6 +12,7 @@ GoConvey comes with a lot of standard assertions you can use with `So()`.
 	So(thing1, ShouldNotBeNil)
 	So(thing1, ShouldBeTrue)
 	So(thing1, ShouldBeFalse)
+	So(thing1, ShouldBeZeroValue)
 
 ### Numeric Quantity comparison
 
