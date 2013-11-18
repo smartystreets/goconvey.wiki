@@ -24,6 +24,8 @@ GoConvey comes with a lot of standard assertions you can use with `So()`.
 	So(1.1, ShouldNotBeBetween, 2, 3)
 	So(1.1, ShouldBeBetweenOrEqual, .9, 1.1)
 	So(1.1, ShouldNotBeBetweenOrEqual, 1000, 2000)
+	So(1.0, ShouldAlmostEqual, 0.99999999, .0001)   // tolerance is optional; default 0.0000000001
+	So(1.0, ShouldNotAlmostEqual, 0.9, .0001)
 
 ### Collections
 
