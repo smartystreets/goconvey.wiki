@@ -38,7 +38,7 @@ http://localhost:8080
 - Silky-smooth appearance and transitions
 - Direct link to the problem lines into Sublime Text editor
 
-[[Scroll to the bottom for a graphical feature tour.|#graphical-feature-tour]]
+[Scroll to the bottom for a graphical feature tour.](Web-UI#graphical-feature-tour)
 
 
 
