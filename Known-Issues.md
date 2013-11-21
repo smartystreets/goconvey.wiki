@@ -4,3 +4,4 @@ The following is a list of (closed/deferred) issues that have proven difficult t
 - [Consolidation of single assertion with `Convey()` call](https://github.com/smartystreets/goconvey/issues/49)
 - [Exclusive `Convey()` to facilitate debugging](https://github.com/smartystreets/goconvey/issues/52)
 - [Using `go test -parallel ...` and `t.Parallel()` is not supported](https://github.com/smartystreets/goconvey/issues/70)
+- Occasionally, some long-poll responses aren't received by the web UI (refreshing or running tests manually is a workaround)
