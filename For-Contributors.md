@@ -1,3 +1,5 @@
+### "A pull request, with test, is best."
+
 Do you have any ideas for this project? Want to tackle any of the
 [open issues](https://github.com/smartystreets/goconvey/issues?direction=desc&sort=created&state=open)?
 Great! As a starting point please take the time to peruse the tests in the part of the project you want 

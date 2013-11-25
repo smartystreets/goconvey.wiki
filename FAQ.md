@@ -28,6 +28,31 @@ For running tests in your terminal, check out how to use [[the idle.py auto-test
 Yep! If you haven't ported all your tests over to GoConvey, your traditional Go test cases will still be run and the results will be reported in the browser.
 
 
+### Is GoConvey supported?
+
+No, not in the commercial sense of the word. Even though it is "sponsored" by SmartyStreets (in that a couple of devs were given company time to work on it), it comes as-is, so "use-at-your-own-risk" -- though honestly you'll probably quite enjoy it. :)
+
+But yes, in the open-source sense of the word, it is supported, meaning: it's not a defunct project. It's very much alive and well. Feel free to submit a pull request with contributions!
+
+
+### Where did GoConvey start?
+
+When SmartyStreets decided to scrap its .NET code (which was pretty much everything) in favor of Go, all the developers started learning and practicing with Go. While Go's built-in `go test` command and standard `testing` package excited us, in practice it left us wanting.
+
+After our first project re-write in Go, using the standard library tests, we found that our tests didn't clearly document what our code was doing, and how it should behave. Assertions weren't clear because they were backward.
+
+On top of that (which is solved by other, more lightweight libraries), we thought a browser tab with test results displayed visually would be really cool and it sounded fun. So originally, GoConvey was written for internal use at SmartyStreets. Then we decided to make it kind of our gift to the Golang community.
+
+
+### Will you add this or that feature?
+
+Maybe, but GoConvey works well enough for us at SmartyStreets as-is. You're welcome to do it.
+
+
+### How do I contribute?
+
+Please do! See our [[contributors|For-Contributors]] page.
+
 
 #### If I'm new to testing, what do you recommend reading?
 
