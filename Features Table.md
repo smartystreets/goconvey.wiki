@@ -18,7 +18,7 @@
 | Colorized console output     |      ✓     |              |   ?   |   ✓   |   ✓   |   ✓   |
 | Non-IT-readable output       |      ✓     |              |       |   ✓   |   ✓   |   ✓   |
 | Randomized test execution    |            |              |       |       |       |   ✓   |
-| Coverage report              |            |              |       |       |       |   ✓   |
+| Coverage report              |      ✓     |              |       |       |       |   ✓   |
 | Skip test blocks/assertions  |      ✓     |       ✓      |   ?   |   ✓   |   ?   |   ✓   |
 | Flexible DSL                 |      ✓     |       ✓      |       |       |       |       |
 | Supports BDD/TDD/Acceptance  |      ✓     |              |       |   ✓   |       |   ✓   |
