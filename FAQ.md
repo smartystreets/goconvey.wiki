@@ -2,6 +2,13 @@
 
 Basically, GoConvey is an extension of the built-in Go test tool. It facilitates [Behavior-driven Development (BDD)](https://en.wikipedia.org/wiki/Behavior-driven_development) in Go, though this is not the only way to use it. Many people continue to write traditional Go tests but prefer [[GoConvey's web UI|Web-UI]] for reporting test results.
 
+There are two main parts to GoConvey:
+
+1. A comprehensive BDD framework
+2. A web UI
+
+Both parts are optional and can be used independently according to your workflow.
+
 
 #### Can I use GoConvey with `go test`?
 
