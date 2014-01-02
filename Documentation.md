@@ -6,3 +6,4 @@
 1. [[Automatic testing|Auto-test]]
 1. [[Feature Comparison|Features Table]]
 1. [[FAQ|FAQ]]
+1. [[Everything you need to know about execution order|Execution-order]]
