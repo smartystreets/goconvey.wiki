@@ -22,11 +22,11 @@ func shouldScareGophersMoreThan(actual interface{}, expected ...interface{}) str
 }
 ```
 
-I can then make use of the assertion function when calling the `So()` method in the tests:
+I can then make use of the assertion function when calling the `so` assertion method in the tests:
 
 ```go
-Convey("All caps always makes text more meaningful", func() {
-    So("BOO!", shouldScareGophersMoreThan, "boo")
+Convey("All caps always makes text more meaningful", c, func() {
+    so("BOO!", shouldScareGophersMoreThan, "boo")
 })
 ```
 

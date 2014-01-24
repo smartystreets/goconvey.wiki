@@ -34,23 +34,23 @@ func TestSomething(t *testing.T) {
 To set up test cases, we use `Convey()` to define scope/context/behavior/ideas, and `So()` to make assertions. For example:
 
 ```go
-Convey("1 should equal 1", t, func() {
-	So(1, ShouldEqual, 1)
+Convey("1 should equal 1", t, func(c Context, so Assertion) {
+	so(1, ShouldEqual, 1)
 })
 ```
 
 There's a working GoConvey test. Notice that we pass in the `*testing.T` object. Only the top-level calls to `Convey()` require that. For nested calls, you can omit it. For instance:
 
 ```go
-Convey("Comparing two variables", t, func() {
+Convey("Comparing two variables", t, func(c Context, so Assertion) {
 	myVar := "Hello, world!"
 
-	Convey(`"Asdf" should NOT equal "qwerty"`, func() {
-		So("Asdf", ShouldNotEqual, "qwerty")
+	Convey(`"Asdf" should NOT equal "qwerty"`, c, func() {
+		so("Asdf", ShouldNotEqual, "qwerty")
 	})
 
-	Convey("myVar should not be nil", func() {
-		So(myVar, ShouldNotBeNil)
+	Convey("myVar should not be nil", c, func() {
+		so(myVar, ShouldNotBeNil)
 	})
 })
 ```
@@ -58,7 +58,7 @@ Convey("Comparing two variables", t, func() {
 If you haven't yet implemented a test or scope, just set its function to `nil` to [[skip|Skip]] it:
 
 ```go
-Convey("This isn't yet implemented", nil)
+Convey("This isn't yet implemented", c, nil)
 ```
 
 

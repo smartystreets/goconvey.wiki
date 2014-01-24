@@ -7,9 +7,9 @@ Sometimes it's nice to ignore or skip an entire scope or some assertions here an
 Changing a `Convey()` to `SkipConvey()` prevents the `func()` passed into that call from running. This also has the consequence of preventing any nested `Convey` registrations from running. The reporter will indicate that the registration was skipped.
 
 ```go
-SkipConvey("Important stuff", func() {			// This func() will not be executed!
-    Convey("More important stuff", func() {
-        So("asdf", ShouldEqual, "asdf")
+SkipConvey("Important stuff", c, func() {			// This func() will not be executed!
+    Convey("More important stuff", c, func() {
+        so("asdf", ShouldEqual, "asdf")
     })
 })
 ```
@@ -27,10 +27,10 @@ intended for temporary code alterations.
 When composing `Convey` registrations, sometimes it's convenient to use `nil` instead of an actual `func()`. Not only does this skip the scope, but it provides an indication in the report that the registration is not complete, and that it's likely your code is missing some test coverage.
 
 ```go
-Convey("Some stuff", func() {
+Convey("Some stuff", c, func() {
 
     // This will show up as 'skipped' in the report
-    Convey("Should go boink", nil)
+    Convey("Should go boink", c, nil)
 
 }
 ```
@@ -39,21 +39,9 @@ Convey("Some stuff", func() {
 
 ### Skipping `So` assertions
 
-Similar to `SkipConvey()`, changing a `So()` to `SkipSo()` prevents the execution of
-that assertion. The report will show that the assertion was skipped.
-
-```go
-Convey("1 Should Equal 2", func() {
-    
-    // This assertion will not be executed and will show up as 'skipped' in the report
-    SkipSo(1, ShouldEqual, 2)
-
-})
-```
-
-And like `SkipConvey`, this function is only intended for use during
-temporary code alterations.
-
+We used to support a `SkipSo()` function for skipping individual assertions. As of 
+version 2.0 this is no longer supported. Just comment out the line in question
+with an optional "TODO" note.
 
 
 ### End of tutorial

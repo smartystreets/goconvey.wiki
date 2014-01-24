@@ -4,17 +4,9 @@ To run your tests, do what you do best in your terminal:
 go test
 ```
 
-**Example output:** (real output is colorized)
+**Example output:** (each '.' is an assertion, real output is colorized)
 
-	.....
-
-	5 assertions and counting
-
-	....
-
-	9 assertions and counting
-
-	PASS
+	.........PASS
 	ok  	github.com/smartystreets/goconvey/examples	0.022s
 
 
@@ -24,7 +16,7 @@ You can also use -v for verbose:
 go test -v
 ```
 
-**Example output:** (real output is colorized)
+**Example output:** (each '✔' is an assertion, real output is colorized)
 
 	=== RUN TestScoring
 
@@ -41,8 +33,6 @@ go test -v
 	      When all strikes are thrown 
 	        The score should be 300. ✔
 
-	5 assertions and counting
-
 	--- PASS: TestScoring (0.00 seconds)
 	=== RUN TestSpec
 
@@ -54,8 +44,6 @@ go test -v
 	      When decremented 
 	        The value should be lesser by one ✔
 	        The value should NOT be what it used to be ✔
-
-	9 assertions and counting
 
 	--- PASS: TestSpec (0.00 seconds)
 	PASS

@@ -79,7 +79,8 @@ There are a few to notice:
 ```sh
 $GOPATH/bin/goconvey -help
 
-Usage of /Users/mike/work/dev/goconvey/bin/goconvey:
+Usage of goconvey:
+  -gobin="go": The path to the 'go' binary (default: search on the PATH)
   -host="127.0.0.1": The host at which to serve http.
   -packages=10: The number of packages to test in parallel. Higher == faster but more costly in terms of computing. (default: 10)
   -poll=250ms: The interval to wait between polling the file system for changes (default: 250ms).

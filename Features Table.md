@@ -7,7 +7,7 @@
 
 | Feature                      | [GoConvey](https://github.com/smartystreets/goconvey) | Native [`go test`](http://golang.org/pkg/testing/) | [Testify](https://github.com/stretchr/testify) | [goblin](https://github.com/franela/goblin) | [PrettyTest](https://github.com/remogatto/prettytest) | [Ginkgo](https://github.com/onsi/ginkgo)
 |----------------------------- | :--------: | :----------: | :---: | :---: | :---: | :---: |
-| Uses `go test`               |      ✓     |       ✓      |   ✓   |   ✓   |   ✓   |   ~   |
+| Leverages `go test`          |      ✓     |       ✓      |   ✓   |   ✓   |   ✓   |   ~   |
 | Web UI                       |      ✓     |              |       |       |       |       |
 | Web UI reports traditional Go tests |  ✓  |              |       |       |       |       |
 | Open files in Sublime Text   |      ✓     |              |       |       |       |       |

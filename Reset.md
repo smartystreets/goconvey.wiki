@@ -3,11 +3,11 @@ When your Conveys have some set-up involved, you may need to tear down after or 
 For example:
 
 ```go
-Convey("These Conveys will be reset after each execution by the reset function below", nil)
+Convey("These Conveys will be reset after each execution by the reset function below", c, nil)
 
-Convey("Another Convey in the same scope...", nil)
+Convey("Another Convey in the same scope...", c, nil)
 
-Reset(func() {
+Reset(c, func() {
     db.Close()
 })
 ```

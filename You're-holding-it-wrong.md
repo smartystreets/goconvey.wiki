@@ -1,6 +1,6 @@
 When a customer emailed Steve Jobs about bad reception on the iPhone 4, [Jobs replied and basically told him](http://www.engadget.com/2010/06/24/apple-responds-over-iphone-4-reception-issues-youre-holding-th/), you're holding it wrong.
 
-Similarly, here are some of the wrong ways to "hold" GoConvey, some of which are not very obvious. Some are
+Similarly, here are some of the wrong ways to "hold" GoConvey, some of which are not very obvious.
 
 ### &bull; `:=` instead of `=` to initialize state
 
@@ -11,11 +11,11 @@ Remember, top-level Conveys are executed once for each nested Convey. _TODO: Exp
 Something like this:
 
 ```go
-Convey("Level 1", t, func() {
+Convey("Level 1", t, func(c Context, so Assertion) {
     for i := 0; i < 3; i++ {
-        Convey("Level 2", func() {
-            Convey("Level 3", func() {
-                So(true, ShouldBeTrue)
+        Convey("Level 2", c, func() {
+            Convey("Level 3", c, func() {
+                so(true, ShouldBeTrue)
             })
         })
     }

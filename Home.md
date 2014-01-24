@@ -21,7 +21,7 @@ View a **[[comprehensive table of all features|Features-Table]]** compared to ot
 ```sh
 # make sure your GOPATH is set
 cd <project path>
-go get github.com/smartystreets/goconvey
+go get -t github.com/smartystreets/goconvey
 $GOPATH/bin/goconvey
 ```
 2. In your browser:
@@ -48,14 +48,14 @@ import (
 func TestIntegerStuff(t *testing.T) {
 	var x int
 
-	Convey("Given some integer with a starting value", t, func() {
+	Convey("Given some integer with a starting value", t, func(c Context, so Assertion) {
 		x = 1
 
-		Convey("When the integer is incremented", func() {
+		Convey("When the integer is incremented", c, func() {
 			x++
 
-			Convey("The value should be greater by one", func() {
-				So(x, ShouldEqual, 2)
+			Convey("The value should be greater by one", c, func() {
+				so(x, ShouldEqual, 2)
 			})
 		})
 	})
@@ -63,7 +63,7 @@ func TestIntegerStuff(t *testing.T) {
 ```
 Save the file, then glance over at your browser window, and you'll see that the new tests have already been run.
 
-Change the assertion (the line with `So()`) to make the test fail, then see the output change in your browser.
+Change the assertion (the line with `so()`) to make the test fail, then see the output change in your browser.
 
 You can also run tests from the terminal as usual, with `go test`. If you want the tests to run automatically in the terminal, check out [[the auto-test script|Auto-test]].
 
