@@ -10,7 +10,7 @@ When using the web UI, Go files being tested must be in the GOPATH under the `sr
 
 ### &bull; `:=` instead of `=` to initialize state
 
-Remember, [top-level Conveys are executed once for each nested Convey](https://github.com/smartystreets/goconvey/wiki/Execution-order). This could cause variables to be re-used across different tests (uh oh!). But this is actually incredibly convenient (see the linked article for why).
+Remember, [top-level Conveys are executed once for each nested Convey](https://github.com/smartystreets/goconvey/wiki/Execution-order). This could cause variables to be unexpectedly re-used or overwritten across different tests (uh oh!). But this is actually incredibly convenient (see the linked article for why).
 
 
 
