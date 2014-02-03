@@ -30,14 +30,19 @@ For running tests in your terminal, check out how to use [[the idle.py auto-test
 
 
 
-#### Does the [web UI](Web-UI) work with traditional Go tests?
+#### Does the [[web UI|Web-UI]] work with traditional Go tests?
 
 Yep! If you haven't ported all your tests over to GoConvey, your traditional Go test cases will still be run and the results will be reported in the browser.
 
 
+#### Why isn't my variable assigned a value like I expect when nesting Conveys?
+
+See [issue #111](https://github.com/smartystreets/goconvey/issues/111).
+
+
 #### Is GoConvey supported?
 
-No, not in the commercial sense of the word. Even though it is "sponsored" by SmartyStreets (in that a couple of devs were given company time to work on it), it comes as-is, so "use-at-your-own-risk" -- though honestly you'll probably quite enjoy it. :)
+Not in the commercial sense of the word, no. Even though it is "sponsored" by SmartyStreets (in that a couple of devs were given company time to work on it), it comes as-is, so "use-at-your-own-risk" -- though honestly you'll probably quite enjoy it. :)
 
 But yes, in the open-source sense of the word, it is supported, meaning: it's not a defunct project. It's very much alive and well. Feel free to submit a pull request with contributions!
 
@@ -58,7 +63,7 @@ Maybe, but GoConvey works well enough for us at SmartyStreets as-is. You're welc
 
 #### How do I contribute?
 
-Please do! See our [[contributors|For-Contributors]] page.
+See our [[contributors|For-Contributors]] page.
 
 
 #### If I'm new to testing, what do you recommend reading?
