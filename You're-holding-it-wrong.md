@@ -1,10 +1,18 @@
 When a customer emailed Steve Jobs about bad reception on the iPhone 4, [Jobs replied and basically told him](http://www.engadget.com/2010/06/24/apple-responds-over-iphone-4-reception-issues-youre-holding-th/), you're holding it wrong.
 
-Similarly, here are some of the wrong ways to "hold" GoConvey, some of which are not very obvious. Some are
+Similarly, here are some of the wrong ways to "hold" GoConvey, some of which are not very obvious (and understandably so).
+
+### Go files not in `src` folder in a Go workspace
+
+When using the web UI, Go files being tested must be in the GOPATH under the `src` directory. The server expects the `src` directory to be present after the GOPATH so it can determine the full package name.
+
+
 
 ### &bull; `:=` instead of `=` to initialize state
 
-Remember, top-level Conveys are executed once for each nested Convey. _TODO: Explanation_
+Remember, [top-level Conveys are executed once for each nested Convey](https://github.com/smartystreets/goconvey/wiki/Execution-order). This could cause variables to be re-used across different tests (uh oh!). But this is actually incredibly convenient (see the linked article for why).
+
+
 
 ### &bull; More than one level of `Convey()` in loop
 
@@ -22,7 +30,8 @@ Convey("Level 1", t, func() {
 })
 ```
 
-won't produce as many assertions as you think. _TODO: Explanation_
+won't produce as many assertions as you think. [Want to try and figure out why?](https://github.com/smartystreets/goconvey/issues/81)
+
 
 ### &bull; Calling `panic(nil)`
 
