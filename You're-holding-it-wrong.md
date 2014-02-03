@@ -2,7 +2,7 @@ When a customer emailed Steve Jobs about bad reception on the iPhone 4, [Jobs re
 
 Similarly, here are some of the wrong ways to "hold" GoConvey, some of which are not very obvious (and understandably so).
 
-### Go files not in `src` folder in a Go workspace
+### &bull; Go files not in `src` folder in a Go workspace
 
 When using the web UI, Go files being tested must be in the GOPATH under the `src` directory. The server expects the `src` directory to be present after the GOPATH so it can determine the full package name.
 
