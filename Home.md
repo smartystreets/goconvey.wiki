@@ -20,9 +20,19 @@ View a **[[comprehensive table of all features|Features-Table]]** compared to ot
 1. In your terminal:
 ```sh
 # make sure your GOPATH is set
-cd <project path>
-go get github.com/smartystreets/goconvey
-$GOPATH/bin/goconvey
+
+# for go version 1.2+:
+$ cd <project path>
+$ go get -t github.com/smartystreets/goconvey
+$ $GOPATH/bin/goconvey
+
+# or, for go versions before 1.2:
+$ cd <project path>
+$ go get github.com/smartystreets/goconvey
+$ go get github.com/jacobsa/oglematchers
+$ $GOPATH/bin/goconvey
+
+
 ```
 2. In your browser:
 ```sh
