@@ -5,7 +5,7 @@
 1. [[Skip/ignore|Skip]]
 1. [[Automatic testing|Auto-test]]
 1. [[Feature Comparison|Features Table]]
-1. [[Opening files in your editor]]
+1. [[Opening files in your editor from the Web UI]]
 1. [[FAQ|FAQ]]
 1. [[Setup methods|Execution-order]]
 1. [[Teardown methods|Reset]]
