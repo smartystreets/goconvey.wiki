@@ -41,6 +41,8 @@ If everything went well, you should click on the `Line #` link in GoConvey's web
 
 ![](http://i.imgur.com/j2kpKwy.png)
 
+Click "Launch Application" (and you'll probably want to check the "Remember..." checkbox as well.
+
 ## Windows
 
 ## Linux
