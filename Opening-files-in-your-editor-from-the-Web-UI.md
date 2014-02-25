@@ -45,4 +45,13 @@ Click "Launch Application" (and you'll probably want to check the "Remember..." 
 
 ## Windows
 
+Until someone comes up with a good tutorial, here are some resources:
+
+- http://msdn.microsoft.com/en-us/library/aa767914(v=vs.85).aspx
+- http://stackoverflow.com/questions/389204/how-do-i-create-my-own-url-protocol-e-g-so
+
 ## Linux
+
+Until someone comes up with a good tutorial, here are some resources:
+
+- http://stackoverflow.com/questions/411544/custom-protocol-in-linux
