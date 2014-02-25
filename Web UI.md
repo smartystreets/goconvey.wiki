@@ -36,7 +36,7 @@ http://localhost:8080
 - Responsive layout so you can squish the browser next to the code if you have to
 - Panics, failed builds, and failed tests are highlighted
 - Silky-smooth appearance and transitions
-- Direct link to the problem lines into Sublime Text editor
+- Direct link to the problem lines (opens your favorite editor--[some assembly required](Opening-files-in-your-editor-from-the-Web-UI))
 
 [Scroll to the bottom for a graphical feature tour.](Web-UI#graphical-feature-tour)
 
