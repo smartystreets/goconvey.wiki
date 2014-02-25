@@ -2,7 +2,7 @@ You may have noticed when your tests fail, GoConvey provides a link directly to 
 
 ![](http://i.imgur.com/6n5Hn8I.gif)
 
-To enable these links, you need to register a custom protocol handler for your platform.
+To enable these links, you need to register a custom URL Scheme handler for your platform. The name of the custom URL Scheme is `goconvey` (clever, huh?).
 
 ## OSX
 
