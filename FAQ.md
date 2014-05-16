@@ -35,11 +35,6 @@ For running tests in your terminal, check out how to use [[the auto-run.py auto-
 Yep! If you haven't ported all your tests over to GoConvey, your traditional Go test cases will still be run and the results will be reported in the browser.
 
 
-#### Why isn't my variable assigned a value like I expect when nesting Conveys?
-
-See [issue #111](https://github.com/smartystreets/goconvey/issues/111).
-
-
 #### Is GoConvey supported?
 
 Not in the commercial sense of the word, no. Even though it is "sponsored" by SmartyStreets (in that a couple of devs were given company time to work on it), it comes as-is, so "use-at-your-own-risk" -- though honestly you'll probably quite enjoy it. :)
