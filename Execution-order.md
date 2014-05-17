@@ -46,3 +46,19 @@ Can you guess what the output would be?
 `A1B2Q9A1C3` is the correct answer.
 
 You're welcome to peruse the [tests in the GoConvey project itself](https://github.com/smartystreets/goconvey/blob/master/convey/isolated_execution_test.go) that document this behavior.
+
+**Gotchas**
+
+Remember that every Convey() call in Go creates a new scope. You should use Foo **=** &Bar{} in order to assign a new value to a previous declared variable. Using foo **:=** &Bar{} creates a new variable in the current scope. Example:
+
+```Go
+    Convey("Setup", func() {
+        foo := &Bar{}
+        Convey("This creates a new variable foo in this scope", func() {
+            foo := &Bar{}
+        }
+        Convey("This assigns a new value to the previous declared foo", func() {
+            foo = &Bar{}
+        }
+    }
+```
