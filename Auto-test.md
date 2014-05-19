@@ -3,7 +3,7 @@ There are two ways to run tests automatically with GoConvey: in the terminal or 
 
 ### 1. In the terminal: idle.py
 
-For viewing test reports in the terminal, use something like [auto-run.py](), 
+For viewing test reports in the terminal, use something like [auto-run.py](https://gist.github.com/mdwhatcott/9107649), 
 which was at one time bundled with GoConvey. First download the script and 
 put it somewhere on your path.
 
