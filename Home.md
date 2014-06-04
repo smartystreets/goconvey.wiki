@@ -76,6 +76,10 @@ Change the assertion (the line with `So()`) to make the test fail, then see the 
 You can also run tests from the terminal as usual, with `go test`. If you want the tests to run automatically in the terminal, check out [[the auto-test script|Auto-test]].
 
 
+### Required Reading
+
+If I could ensure that every GoConvey user read only one bit of code from this repository it would be the [isolated execution tests](https://github.com/smartystreets/goconvey/blob/master/convey/isolated_execution_test.go). Those tests are the very best documentation for the GoConvey execution model.
+
 ### Full Documentation
 
 See the [[documentation index|Documentation]] for details about assertions, writing tests, execution, etc.
