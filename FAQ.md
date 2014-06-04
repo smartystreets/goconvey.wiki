@@ -15,6 +15,10 @@ Both parts are optional and can be used independently according to your workflow
 Yes, that's the point!
 
 
+#### Why do my `Convey` blocks execute in a strange order?
+
+Please read the [isolated execution tests](https://github.com/smartystreets/goconvey/blob/master/convey/isolated_execution_test.go). They are the best form of documentation for the execution model of GoConvey, which is very powerful but not apparent at first.
+
 
 #### What is [[the web UI|Web-UI]]?
 
