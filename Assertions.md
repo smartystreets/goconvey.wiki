@@ -33,6 +33,8 @@ GoConvey comes with a lot of standard assertions you can use with `So()`.
 	So([]int{2, 4, 6}, ShouldNotContain, 5)
 	So(4, ShouldBeIn, ...[]int{2, 4, 6})
 	So(4, ShouldNotBeIn, ...[]int{1, 3, 5})
+	So([]int{}, ShouldBeEmpty)
+	So([]int{1}, ShouldNotBeEmpty)
 
 ### Strings
 
