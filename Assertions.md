@@ -69,8 +69,8 @@ GoConvey comes with a lot of standard assertions you can use with `So()`.
 	So(time.Now(), ShouldHappenBetween, time.Now(), time.Now())
 	So(time.Now(), ShouldHappenOnOrBetween, time.Now(), time.Now())
 	So(time.Now(), ShouldNotHappenOnOrBetween, time.Now(), time.Now())
-	So(time.New(), ShouldHappenWithin, duration, time.Now())
-	So(time.New(), ShouldNotHappenWithin, duration, time.Now())
+	So(time.Now(), ShouldHappenWithin, duration, time.Now())
+	So(time.Now(), ShouldNotHappenWithin, duration, time.Now())
 
 Thanks to [github.com/jacobsa](https://github.com/jacobsa) for his excellent 
 [oglematchers](https://github.com/jacobsa/oglematchers) library, which
