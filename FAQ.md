@@ -5,7 +5,7 @@ Basically, GoConvey is an extension of the built-in Go test tool. It facilitates
 There are two main parts to GoConvey:
 
 1. A comprehensive BDD framework
-2. A web UI
+2. A server & web UI
 
 Both parts are optional and can be used independently according to your workflow.
 
@@ -37,6 +37,30 @@ For running tests in your terminal, check out how to use [[the auto-run.py auto-
 #### Does the [[web UI|Web-UI]] work with traditional Go tests?
 
 Yep! If you haven't ported all your tests over to GoConvey, your traditional Go test cases will still be run and the results will be reported in the browser.
+
+
+#### How can I get debug output to appear next to my assertions, rather than up at the function level?
+
+Use `convey.Print` or `convey.Printf` or `convey.Println` just as you would from the `fmt` package. This will cause the output to show up by your assertions rather than up at a higher level.
+
+
+#### How can I force tests to continue executing even after a failure?
+
+By default, a test failure or panic causes future tests in that scope to halt. To have tests continue running, you can pass in a FailureMode in a `Convey()` call:
+
+```go
+Convey("A", t, FailureContinues, func() {
+    // ...
+})
+```
+
+All nested Conveys will inherit that setting. You can also set the default FailureMode in an `init()` function with `SetDefaultFailureMode()`, like so:
+
+```go
+func init() {
+    SetDefaultFailureMode(FailureContinues)
+}
+```
 
 
 #### Is GoConvey supported?
