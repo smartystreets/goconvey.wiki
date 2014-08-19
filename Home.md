@@ -21,15 +21,8 @@ View a **[[comprehensive table of all features|Features-Table]]** compared to ot
 ```sh
 # make sure your GOPATH is set
 
-# for go version 1.2+:
-$ cd <project path>
-$ go get -t github.com/smartystreets/goconvey
-$ $GOPATH/bin/goconvey
-
-# or, for go versions before 1.2:
 $ cd <project path>
 $ go get github.com/smartystreets/goconvey
-$ go get github.com/jacobsa/oglematchers
 $ $GOPATH/bin/goconvey
 
 
