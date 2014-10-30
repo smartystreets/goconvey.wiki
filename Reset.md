@@ -3,11 +3,26 @@ When your Conveys have some set-up involved, you may need to tear down after or 
 For example:
 
 ```go
-Convey("These Conveys will be reset after each execution by the reset function below", nil)
+Convey("Top-level", t, func() {
 
-Convey("Another Convey in the same scope...", nil)
+    // setup (run before each `Convey` at this scope):
+    db.Open()
+    db.Initialize()
 
-Reset(func() {
-    db.Close()
+    Convey("Test a query", func() {
+        db.Query()
+        // TODO: assertions here
+    })
+
+    Convey("Test inserts", func() {
+        db.Insert()
+        // TODO: assertinos here
+    })
+
+    Reset(func() {
+        // This reset is run after each `Convey` at the same scope.
+        db.Close()
+    })
+
 })
 ```
