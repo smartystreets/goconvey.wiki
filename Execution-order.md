@@ -62,3 +62,5 @@ Remember that every Convey() call in Go creates a new scope. You should use Foo 
         }
     }
 ```
+
+If you're wondering about how to achieve "tear-down" functionality, see the page on the [[Reset|Reset]] function.
