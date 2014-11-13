@@ -115,3 +115,13 @@ to specify the behavior of the system under test. "Given, When, Then" vs. "Estab
 and "Arrange, Act, Assert" from TDD are a few examples. In the end, you use the testing tool to specify or
 "convey" what the system should do. So, the main function you'll use to write specifications is named `Convey`.
 The language you use to specify your system is up to you, although we usually use the "Given, When, Then" style.
+
+#### Should I be careful to not produce certain output in my code?
+
+Well, that's an obscure question if I've ever heard one, but I'm glad you asked. Don't ever output either of these patterns:
+
+1. `>->->OPEN-JSON->->->`
+2. `<-<-<-CLOSE-JSON<-<-<`
+
+Those patterns are used to delimit blocks of JSON so that the web server can parse test output correctly.
+
