@@ -1,7 +1,7 @@
 ## GoConvey Test Package Profiles
 
 When using the [[web UI|Web-UI]] it would be nice to be able to customize the flags used when running `go test` in a specific
-package. It would also be nice to somehow mark a package as persistently ignored or disabled so that when the UI starts sometime in the future, you don't have to click ignore on that package again. Well, there's a way to do both of those things by creating a text file in that package that satisfied the following regex:
+package*. It would also be nice to somehow mark a package as persistently ignored or disabled so that when the UI starts sometime in the future, you don't have to click ignore on that package again. Well, there's a way to do both of those things by creating a text file in that package that satisfied the following regex:
 
 	.+\.goconvey
 
@@ -30,3 +30,5 @@ Far from being an exhaustive list, here are some intended use cases:
 - Using the `-timeout` flag may help prevent manual restarts of the goconvey server in the event of a mistaken infinite loop (come on, admit it--you know it's happened to you!).
 
 Please see the `examples.goconvey` profile in the examples package (`github.com/smartystreets/goconvey/examples`) for, well, an example. Happy testing!
+
+* A profile only applies to the containing package (same folder), not any nested packages (sub-folders).
