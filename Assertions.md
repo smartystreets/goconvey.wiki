@@ -4,7 +4,7 @@ GoConvey comes with a lot of standard assertions you can use with `So()`.
 
 	So(thing1, ShouldEqual, thing2)
 	So(thing1, ShouldNotEqual, thing2)
-	So(thing1, ShouldResemble, thing2)		// a deep equals for arrays and structs
+	So(thing1, ShouldResemble, thing2)		// a deep equals for arrays, slices, maps, and structs
 	So(thing1, ShouldNotResemble, thing2)
 	So(thing1, ShouldPointTo, thing2)
 	So(thing1, ShouldNotPointTo, thing2)
