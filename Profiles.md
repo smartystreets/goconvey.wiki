@@ -29,6 +29,6 @@ Far from being an exhaustive list, here are some intended use cases:
 - Using the `-run` flag can allow you to focus on specific test functions in a package. Combined with `FocusConvey` you could limit test execution to a single test case within a single test function--handy if displaying lots of debug information.
 - Using the `-timeout` flag may help prevent manual restarts of the goconvey server in the event of a mistaken infinite loop (come on, admit it--you know it's happened to you!).
 
-Please see the `examples.goconvey` profile in the examples package (`github.com/smartystreets/goconvey/examples`) for, well, an example. Happy testing!
+Please see the `examples.goconvey` profile in the examples package ([`github.com/smartystreets/goconvey/examples`](https://github.com/smartystreets/goconvey/tree/master/examples)) for, well, an example. Happy testing!
 
 * A profile only applies to the containing package (same folder), not any nested packages (sub-folders).
