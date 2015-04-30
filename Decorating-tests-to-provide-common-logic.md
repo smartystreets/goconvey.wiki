@@ -7,15 +7,17 @@ This is useful for otherwise shared common state, like database transactions, wh
 The basic idea is this:
 
 * Provide a function which performs the following:
-  1. Accepts a closure ``f`` as a parameter which will be invoked with the initialized resource or state
-  2. Creates and returns a ``func()`` which performs the following:
+  1. Accepts a closure `f` as a parameter which will be invoked with the initialized resource or state
+  2. Creates and returns a `func()` which performs the following:
      1. Initializes the resource
-     2. Provides a ``Reset`` for the resource, if needed
-     3. Executes the closure ``f``
+     2. Provides a `Reset` for the resource, if needed
+     3. Executes the closure `f`
 * Then to use this function in tests:
   1. Create a closure which takes the initialized resource or state as a parameter
   2. Pass this closure to the created helper function
-  3. Pass the result from the helper function as the block to a ``Convey`` invocation
+  3. Pass the result from the helper function as the block to a `Convey` invocation
+
+**Note**: When reporting failures, the failure will be reported by traversing the stack trace looking for the first location in a file that ends with `_test.go`.  For this reason, it is important that calls to `So` appear in such a file.  Otherwise, the error will be reported at a different (probably higher) level in the stack and it will be unclear exactly what failure has occurred.
 
 ## Example
 
