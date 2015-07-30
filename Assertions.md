@@ -49,7 +49,6 @@ GoConvey comes with a lot of standard assertions you can use with `So()`.
 
 ### panic
         
-        // See https://github.com/smartystreets/goconvey/issues/108
 	So(func(), ShouldPanic)
 	So(func(), ShouldNotPanic)
 	So(func(), ShouldPanicWith, "")		// or errors.New("something")
