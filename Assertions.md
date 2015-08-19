@@ -35,6 +35,10 @@ GoConvey comes with a lot of standard assertions you can use with `So()`.
 	So(4, ShouldNotBeIn, ...[]int{1, 3, 5})
 	So([]int{}, ShouldBeEmpty)
 	So([]int{1}, ShouldNotBeEmpty)
+	So(map[string]string{"a": "b"}, ShouldContainKey, "a")
+	So(map[string]string{"a": "b"}, ShouldNotContainKey, "b")
+	So(map[string]string{"a": "b"}, ShouldNotBeEmpty)
+	So(map[string]string{}, ShouldBeEmpty)
 
 ### Strings
 
