@@ -63,6 +63,11 @@ func init() {
 ```
 
 
+#### Why can't I open a coverage report (404 Not Found) of a tested file?
+
+You have to make sure that the package you are testing lives inside your $GOPATH.
+
+
 #### Is GoConvey supported?
 
 Not in the commercial sense of the word, no. Even though it is "sponsored" by SmartyStreets (in that a couple of devs were given company time to work on it), it comes as-is, so "use-at-your-own-risk" -- though honestly you'll probably quite enjoy it. :)
