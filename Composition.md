@@ -39,7 +39,7 @@ Convey("1 should equal 1", t, func() {
 })
 ```
 
-There's a working GoConvey test. Notice that we pass in the `*testing.T` object. Only the top-level calls to `Convey()` require that. For nested calls, you can omit it. For instance:
+There's a working GoConvey test. Notice that we pass in the `*testing.T` object. Only the top-level calls to `Convey()` require that. For nested calls, you must omit it. For instance:
 
 ```go
 Convey("Comparing two variables", t, func() {
