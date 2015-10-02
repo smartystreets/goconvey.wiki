@@ -39,6 +39,7 @@ GoConvey comes with a lot of standard assertions you can use with `So()`.
 	So(map[string]string{"a": "b"}, ShouldNotContainKey, "b")
 	So(map[string]string{"a": "b"}, ShouldNotBeEmpty)
 	So(map[string]string{}, ShouldBeEmpty)
+	So(map[string]string{"a": "b"}, ShouldHaveLength, 1) // supports map, slice, chan, and string
 
 ### Strings
 
