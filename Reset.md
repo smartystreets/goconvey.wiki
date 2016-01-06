@@ -16,7 +16,7 @@ Convey("Top-level", t, func() {
 
     Convey("Test inserts", func() {
         db.Insert()
-        // TODO: assertinos here
+        // TODO: assertions here
     })
 
     Reset(func() {
