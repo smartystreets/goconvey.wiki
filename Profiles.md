@@ -22,7 +22,7 @@ The result of creating such a file is that if `ignore` is found as the first non
 1. `-v` is always used so there's no need to ever include this flag.
 1. `-cover`, `-covermode` and `-coverprofile` are specified by the GoConvey server so including these flags will have no effect. (Let me know if you really want to be able to specify `-covermode` for values other than `set` which is what GoConvey uses by default.)
 1. `-tags` will be passed appropriately through to `go test`, `go list`, etc. calls, so if you need a special tag to build your package or your tests, it should get picked up correctly.
-1. Many of the profiling/benchmarking flags haven't really been used much be the core goconvey developers so we aren't sure if they will work as they normally do when applied to a goconvey package profile.
+1. Many of the profiling/benchmarking flags haven't really been used much by the core goconvey developers so we aren't sure if they will work as they normally do when applied to a goconvey package profile.
 
 Far from being an exhaustive list, here are some intended use cases:
 
