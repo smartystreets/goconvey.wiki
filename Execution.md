@@ -71,6 +71,6 @@ If you're tired of hitting <kbd>↑</kbd>, <kbd>Enter</kbd> all the time, try [[
 If you're tired of the terminal altogether, check out the [[web UI|Web-UI]] which displays test output elegantly in the browser.
 
 
-### [[One more page to go|Skip]]
+### [[Next|Skip]]
 
-Finally, [[learn about `Skip`|Skip]] to skip/ignore scopes and assertions.
+Finally, [[learn about Skip|Skip]] to skip/ignore scopes and assertions.
