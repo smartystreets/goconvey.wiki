@@ -4,9 +4,8 @@ Sometimes a test suite might need an assertion that is too specific to be includ
 func should<do-something>(actual interface{}, expected ...interface{}) string {
     if <some-important-condition-is-met(actual, expected)> {
         return ""   // empty string means the assertion passed
-    } else {
-        return "<some descriptive message detailing why the assertion failed...>"
     }
+    return "<some descriptive message detailing why the assertion failed...>"
 }
 ```
 
