@@ -16,7 +16,7 @@ func shouldScareGophersMoreThan(actual interface{}, expected ...interface{}) str
     if actual == "BOO!" && expected[0] == "boo" {
         return ""
     }
-        return "Ha! You'll have to get a lot friendlier with the capslock if you want to scare a gopher!"
+    return "Ha! You'll have to get a lot friendlier with the capslock if you want to scare a gopher!"
 }
 ```
 
