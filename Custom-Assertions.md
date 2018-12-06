@@ -15,9 +15,8 @@ Suppose I implemented the following assertion:
 func shouldScareGophersMoreThan(actual interface{}, expected ...interface{}) string {
     if actual == "BOO!" && expected[0] == "boo" {
         return ""
-    } else {
-        return "Ha! You'll have to get a lot friendlier with the capslock if you want to scare a gopher!"
     }
+        return "Ha! You'll have to get a lot friendlier with the capslock if you want to scare a gopher!"
 }
 ```
 
