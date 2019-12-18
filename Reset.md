@@ -9,12 +9,12 @@ Convey("Top-level", t, func() {
     db.Open()
     db.Initialize()
 
-    Convey("Test a query", func() {
+    Convey("Test a query", t, func() {
         db.Query()
         // TODO: assertions here
     })
 
-    Convey("Test inserts", func() {
+    Convey("Test inserts", t, func() {
         db.Insert()
         // TODO: assertions here
     })
