@@ -27,7 +27,7 @@ Convey A
 > easier to read for completeness (versus pages of unit tests) while still 
 > allowing for very well isolated tests (for each branch in the tree).
 
-In the psuedo code above, `Convey A` serves as a "Setup" method for `Convey B`
+In the pseudocode above, `Convey A` serves as a "Setup" method for `Convey B`
 and `Convey C` and is run separately for each. Here's a more complex example:
                                        
 ```
