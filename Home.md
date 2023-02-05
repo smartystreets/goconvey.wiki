@@ -23,6 +23,7 @@ View a **[[comprehensive table of all features|Features-Table]]** compared to ot
 
 $ cd <project path>
 $ go get github.com/smartystreets/goconvey
+$ go install github.com/smartystreets/goconvey
 $ $GOPATH/bin/goconvey
 
 
