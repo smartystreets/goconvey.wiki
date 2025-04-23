@@ -49,12 +49,16 @@ import (
 	. "github.com/smartystreets/goconvey/convey"
 )
 
-func TestIntegerStuff(t *testing.T) {
+func Incr(i int) int {
+        return i+1
+}
+
+func TestIncr(t *testing.T) {
 	Convey("Given some integer with a starting value", t, func() {
 		x := 1
 
 		Convey("When the integer is incremented", func() {
-			x++
+			x = Incr(x)
 
 			Convey("The value should be greater by one", func() {
 				So(x, ShouldEqual, 2)
